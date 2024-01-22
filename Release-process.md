@@ -4,7 +4,7 @@
 * Create a [releases](https://github.com/Prime-Holding/rx_bloc/release)
   * Draft a release
   * Create a tag from the built-in functionality following the convention
-  * Pick the master branch in the master branch
+  * Pick the master branch in the target branch
   * Fill the release title (the same as the tag name)
   * Copy paste the content from the change log to the release description
   * Click on the "Publish Release" button
