@@ -1,4 +1,4 @@
-* Create a PR from develop to master branch
+* Create a PR from develop to the master branch
 * Take notes, which packages need to be released, based on the package change log files shown in the PR
 * Merge the PR
 * Create a [releases](https://github.com/Prime-Holding/rx_bloc/release)
