@@ -9,3 +9,4 @@
   * Set the release title (the same as the tag name).
   * Set the release notes based on the package change log.
   * Submit the form by through the **Publish release** button.
+* Review and approve the **pending deployment** Github workflow pipelines
