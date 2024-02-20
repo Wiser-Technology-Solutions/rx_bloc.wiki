@@ -1,3 +1,5 @@
+* Update package version and add notes to CHANGELOG.md file for it
+  * In case of `rx_bloc_cli` package, make sure [`rxBlocCliPackageVersion` constant](https://github.com/Prime-Holding/rx_bloc/blob/develop/packages/rx_bloc_cli/lib/src/rx_bloc_cli_constants.dart#L2) is updated to reflect the current version
 * Create a PR from develop to the master branch.
 * Take notes, which packages need to be released, based on the package change log files shown in the PR.
 * Merge the PR.
