@@ -1,5 +1,6 @@
 When adding URLs as part of the documentation:
 - If they are part of the public package documentation (`README.md` or `CHANGELOG.md`), use full paths
+  - When editing the `README.md` file for projects generated with `rx_bloc_cli`, make sure to include a mapping of relative to full paths inside the `replace_file_contents` function of the `rx_bloc_cli/bin/compile_test_project.sh` script
 - If the URL is referencing a file or directory, a relative path is preferred 
 
 Any conversations opened on a PR should be closed by the same person.
